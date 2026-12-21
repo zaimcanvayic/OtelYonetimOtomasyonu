@@ -1,0 +1,34 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+*.tmp
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+publish/
+
+## Runtime Database & Logs
+Logs/
+*.db-wal
+*.db-shm
+*.db-journal
+
+## License / Secrets (never commit!)
+*License*.txt
+*license*.txt
+*.lic
+*.pfx
+*.key
+.env
+
+## OS generated files
+Thumbs.db
+.DS_Store
+desktop.ini
